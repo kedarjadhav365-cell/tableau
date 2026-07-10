@@ -35,13 +35,6 @@ Extensive data cleaning and transformation were performed in Power Query to prep
 ## 📈 DAX & Advanced Analytics
 Developed dynamic DAX measures to track KPIs, SLA compliance, and financial variance.
 
-> **Sample Measure: Net Demurrage Variance**
-> ```dax
-> Net_Demurrage_Variance = 
-> VAR ActualDemurrage = SUM(Fact_Logistics[DemurrageCost])
-> VAR BudgetedDemurrage = SUM(Fact_Budget[TargetDemurrage])
-> RETURN ActualDemurrage - BudgetedDemurrage
-> ```
 
 ## 📊 Key Insights & Business Recommendations
 1. **Ocean Freight Bottlenecks:** Sea carriers accounted for only 15% of total volume but generated 72% of all demurrage costs, specifically spiking during the Q2 monsoon season in West Coast ports.
