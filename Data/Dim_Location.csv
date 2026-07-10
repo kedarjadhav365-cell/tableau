@@ -1,0 +1,26 @@
+LocationID,LocationName,Country,HubType,City_State
+L01,Pune Distribution Center,India,Distribution Center,Pune
+L02,Mumbai Sea Port,India,Sea Port,Mumbai
+L03,Delhi Air Hub,India,Air Hub,Delhi
+L04,Bengaluru Fulfillment Center,India,Fulfillment Center,Bengaluru
+L05,Hyderabad Air Hub,India,Air Hub,Hyderabad
+L06,Chennai Sea Port,India,Sea Port,Chennai
+L07,Kolkata Sea Port,India,Sea Port,Kolkata
+L08,Ahmedabad Distribution Center,India,Distribution Center,Ahmedabad
+L09,Nagpur Rail Hub,India,Rail Hub,Nagpur
+L10,Jaipur Warehouse,India,Warehouse,Jaipur
+L11,Lucknow Warehouse,India,Warehouse,Lucknow
+L12,Surat Warehouse,India,Warehouse,Surat
+L13,Visakhapatnam Sea Port,India,Sea Port,Visakhapatnam
+L14,Kochi Sea Port,India,Sea Port,Kochi
+L15,Indore Warehouse,India,Warehouse,Indore
+L16,Patna Warehouse,India,Warehouse,Patna
+L17,Bhopal Warehouse,India,Warehouse,Bhopal
+L18,Vadodara Warehouse,India,Warehouse,Vadodara
+L19,Ludhiana Rail Hub,India,Rail Hub,Ludhiana
+L20,Agra Warehouse,India,Warehouse,Agra
+L21,Nashik Warehouse,India,Warehouse,Nashik
+L22,Varanasi Warehouse,India,Warehouse,Varanasi
+L23,Rajkot Warehouse,India,Warehouse,Rajkot
+L24,Guwahati Distribution Center,India,Distribution Center,Guwahati
+L25,Bhubaneswar Warehouse,India,Warehouse,Bhubaneswar

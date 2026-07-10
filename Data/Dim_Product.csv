@@ -1,0 +1,61 @@
+ProductID,SKU,ProductName,UnitWeight_kg,UnitPrice,Category
+PRD001,SKU-CON-7265,Consumer Electronics Model B1,9.53,1909.14,Consumer Electronics
+PRD002,SKU-NET-9322,Networking Model C2,1.05,1828.35,Networking
+PRD003,SKU-ENT-6311,Enterprise Servers Model D3,48.95,10132.72,Enterprise Servers
+PRD004,SKU-OFF-9666,Office Equip Model E4,6.37,1501.25,Office Equip
+PRD005,SKU-IND-1189,Industrial Model F5,112.77,5648.84,Industrial
+PRD006,SKU-ENT-2528,Enterprise Servers Model G6,36.64,8539.13,Enterprise Servers
+PRD007,SKU-ENT-9792,Enterprise Servers Model H7,36.26,4067.75,Enterprise Servers
+PRD008,SKU-OFF-7235,Office Equip Model I8,8.18,718.67,Office Equip
+PRD009,SKU-CON-4152,Consumer Electronics Model J9,1.66,1091.61,Consumer Electronics
+PRD010,SKU-CON-4843,Consumer Electronics Model K10,6.79,725.64,Consumer Electronics
+PRD011,SKU-NET-1995,Networking Model L11,9.71,1850.84,Networking
+PRD012,SKU-IND-2016,Industrial Model M12,464.84,2581.81,Industrial
+PRD013,SKU-OFF-5859,Office Equip Model N13,8.52,2131.33,Office Equip
+PRD014,SKU-IND-9006,Industrial Model O14,174.2,5190.56,Industrial
+PRD015,SKU-CON-7736,Consumer Electronics Model P15,4.25,889.68,Consumer Electronics
+PRD016,SKU-IND-7184,Industrial Model Q16,405.58,12574.34,Industrial
+PRD017,SKU-OFF-3454,Office Equip Model R17,8.58,943.43,Office Equip
+PRD018,SKU-IND-6056,Industrial Model S18,349.67,9433.88,Industrial
+PRD019,SKU-CON-7910,Consumer Electronics Model T19,9.73,2168.47,Consumer Electronics
+PRD020,SKU-CON-2484,Consumer Electronics Model U20,0.88,1423.82,Consumer Electronics
+PRD021,SKU-NET-2757,Networking Model V21,9.01,1224.26,Networking
+PRD022,SKU-NET-4157,Networking Model W22,6.24,1215.98,Networking
+PRD023,SKU-OFF-4627,Office Equip Model X23,6.43,914.27,Office Equip
+PRD024,SKU-CON-8392,Consumer Electronics Model Y24,8.89,1002.76,Consumer Electronics
+PRD025,SKU-CON-8526,Consumer Electronics Model Z25,6.65,96.56,Consumer Electronics
+PRD026,SKU-NET-1663,Networking Model A26,5.57,1042.09,Networking
+PRD027,SKU-OFF-2853,Office Equip Model B27,3.57,1269.7,Office Equip
+PRD028,SKU-OFF-2636,Office Equip Model C28,9.64,746.57,Office Equip
+PRD029,SKU-CON-1854,Consumer Electronics Model D29,0.85,1482.73,Consumer Electronics
+PRD030,SKU-CON-6791,Consumer Electronics Model E30,9.13,664.26,Consumer Electronics
+PRD031,SKU-IND-9958,Industrial Model F31,316.71,2693.04,Industrial
+PRD032,SKU-MED-7287,Medical Model G32,10.47,23425.88,Medical
+PRD033,SKU-MED-1659,Medical Model H33,7.77,9120.69,Medical
+PRD034,SKU-CON-3911,Consumer Electronics Model I34,2.59,1576.93,Consumer Electronics
+PRD035,SKU-ENT-5736,Enterprise Servers Model J35,47.92,7290.46,Enterprise Servers
+PRD036,SKU-IND-1262,Industrial Model K36,380.85,4838.32,Industrial
+PRD037,SKU-IND-3049,Industrial Model L37,417.75,10019.2,Industrial
+PRD038,SKU-OFF-8400,Office Equip Model M38,9.67,1498.3,Office Equip
+PRD039,SKU-CON-2648,Consumer Electronics Model N39,7.4,2138.54,Consumer Electronics
+PRD040,SKU-NET-6592,Networking Model O40,9.04,1450.3,Networking
+PRD041,SKU-IND-3869,Industrial Model P41,52.28,4121.48,Industrial
+PRD042,SKU-CON-5911,Consumer Electronics Model Q42,9.95,447.29,Consumer Electronics
+PRD043,SKU-IND-5555,Industrial Model R43,342.33,15214.54,Industrial
+PRD044,SKU-CON-4436,Consumer Electronics Model S44,6.55,818.53,Consumer Electronics
+PRD045,SKU-CON-8022,Consumer Electronics Model T45,9.11,1123.04,Consumer Electronics
+PRD046,SKU-CON-8679,Consumer Electronics Model U46,2.35,1866.29,Consumer Electronics
+PRD047,SKU-NET-2060,Networking Model V47,9.43,2749.51,Networking
+PRD048,SKU-OFF-1190,Office Equip Model W48,4.57,2883.31,Office Equip
+PRD049,SKU-CON-2816,Consumer Electronics Model X49,2.31,623.19,Consumer Electronics
+PRD050,SKU-CON-8455,Consumer Electronics Model Y50,8.52,1913.21,Consumer Electronics
+PRD051,SKU-IND-1784,Industrial Model Z51,211.39,4953.25,Industrial
+PRD052,SKU-MED-6801,Medical Model A52,4.46,20394.01,Medical
+PRD053,SKU-MED-6625,Medical Model B53,16.58,26511.2,Medical
+PRD054,SKU-ENT-9173,Enterprise Servers Model C54,36.98,4272.54,Enterprise Servers
+PRD055,SKU-MED-6919,Medical Model D55,18.02,13097.09,Medical
+PRD056,SKU-IND-2148,Industrial Model E56,66.17,8719.07,Industrial
+PRD057,SKU-MED-4854,Medical Model F57,17.49,9957.22,Medical
+PRD058,SKU-CON-1004,Consumer Electronics Model G58,1.71,1202.87,Consumer Electronics
+PRD059,SKU-CON-7966,Consumer Electronics Model H59,8.5,556.99,Consumer Electronics
+PRD060,SKU-NET-5752,Networking Model I60,1.76,2221.7,Networking
